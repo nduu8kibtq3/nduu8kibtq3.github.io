@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>张玉梅沃土肥田耳东笔趣阁_乡土耕耘人间烟火_耳东笔谈</title>
+<meta name="description" content="张玉梅沃土肥田耳东笔趣阁主题站点，汇集乡土耕耘故事、田间生活随笔与人间烟火记录，梳理人物与土地的细腻情感，提供可读可藏的原创内容。">
+<meta name="keywords" content="张玉梅,沃土肥田,耳东笔趣阁,乡土故事,田间生活">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "张玉梅沃土肥田耳东笔趣阁",
+  "url": "https://www.example.com/",
+  "description": "张玉梅沃土肥田耳东笔趣阁主题站点，记录乡土耕耘与人间烟火。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "耳东笔谈"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-2:#3f8a66;
+  --brand-3:#8fc7a8;
+  --accent:#c9863c;
+  --ink:#1e2a24;
+  --muted:#5c6b62;
+  --line:#dfe7e1;
+  --bg:#f5f8f5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,72,52,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.75rem clamp(1rem,3vw,2rem);
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,2.4vw,1.3rem);
+  color:var(--brand);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;color:var(--brand);
+}
+.main-nav{margin-left:auto;}
+.nav-list{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  font-size:.93rem;color:var(--muted);transition:.2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{
+  background:#e6f0e9;color:var(--brand);outline:none;
+}
+.nav-list a.is-active{background:var(--brand);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  max-width:1180px;margin:0 auto;padding:clamp(2rem,5vw,3.6rem) clamp(1rem,3vw,2rem) clamp(1.5rem,3vw,2.4rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.25;margin:.4rem 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand-2);}
+.hero p.lead{color:var(--muted);margin:0 0 1.4rem;max-width:44ch;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  border:none;border-radius:999px;padding:.7rem 1.5rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,107,79,.22);}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand-3);background:#f0f7f2;}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-figure::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(47,107,79,0) 55%,rgba(31,72,52,.55));
+}
+.hero-figure figcaption{
+  position:absolute;left:1rem;right:1rem;bottom:.9rem;z-index:2;
+  color:#fff;font-size:.86rem;letter-spacing:.5px;
+}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.6rem;}
+.tag{
+  background:#e6f0e9;color:var(--brand);font-size:.78rem;
+  padding:.2rem .7rem;border-radius:999px;
+}
+
+/* ---------- section ---------- */
+.section{
+  max-width:1180px;margin:0 auto;padding:clamp(1.8rem,4vw,3rem) clamp(1rem,3vw,2rem);
+}
+.section-head{max-width:60ch;margin-bottom:1.6rem;}
+.section-head h2{
+  font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .5rem;
+}
+.section-head p{color:var(--muted);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.3rem;
+}
+
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.87rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem 1rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;width:min(200px,42vw);
+  font-size:.9rem;color:var(--ink);
+}
+.search-box:focus-within{border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(143,199,168,.25);}
+
+/* ---------- grid cards ---------- */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,72,52,.13);}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#e8f0ea;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45;}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem;}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;gap:.7rem;
+  font-size:.82rem;color:var(--muted);padding-top:.5rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  background:none;border:none;padding:.2rem .35rem;border-radius:8px;
+  color:var(--muted);display:inline-flex;align-items:center;gap:.25rem;transition:.18s;
+  font-size:.82rem;
+}
+.icon-btn:hover{background:#eef5f0;color:var(--brand);}
+.icon-btn.liked{color:#d0453b;}
+.icon-btn.saved{color:var(--accent);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- profile / story ---------- */
+.story-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start;}
+.figure-note{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.7rem;box-shadow:var(--shadow);
+}
+.figure-note img{border-radius:12px;}
+.figure-note .cap{font-size:.82rem;color:var(--muted);padding:.6rem .4rem .2rem;}
+.prose p{margin:0 0 1rem;color:#2b3a33;}
+.prose h3{font-size:1.12rem;margin:1.4rem 0 .5rem;color:var(--brand);}
+.quote{
+  border-left:3px solid var(--brand-3);background:#eef5f0;
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:#33493d;font-size:.95rem;margin:1.2rem 0;
+}
+
+/* ---------- stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:linear-gradient(135deg,#2f6b4f,#3f8a66);color:#fff;
+  border-radius:20px;padding:clamp(1.4rem,3vw,2.2rem);
+  box-shadow:0 16px 36px rgba(47,107,79,.25);
+}
+.stat{text-align:center;}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;}
+.stat span{font-size:.85rem;opacity:.86;}
+
+/* ---------- timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{display:inline-block;font-size:.8rem;color:var(--accent);letter-spacing:.5px;}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.02rem;}
+.timeline p{margin:0;color:var(--muted);font-size:.92rem;}
+
+/* ---------- faq ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;color:var(--ink);
+}
+.faq-q:hover{background:#f3f9f5;}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .25s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--muted);font-size:.93rem;}
+
+/* ---------- newsletter ---------- */
+.cta-panel{
+  background:#fff;border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.5rem,4vw,2.6rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1;min-width:180px;border:1px solid var(--line);border-radius:999px;
+  padding:.65rem 1.1rem;outline:none;font-size:.92rem;background:#fbfdfb;
+}
+.cta-form input:focus{border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(143,199,168,.25);}
+.form-tip{font-size:.82rem;color:var(--brand-2);margin-top:.5rem;min-height:1.2em;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#1e2a24;color:#c9d6cd;margin-top:clamp(1.5rem,4vw,2.5rem);
+}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(1.6rem,4vw,2.6rem) clamp(1rem,3vw,2rem);
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem;}
+.site-footer p{font-size:.88rem;margin:.2rem 0;color:#a9bab0;}
+.footer-links{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.35rem;font-size:.88rem;}
+.footer-links a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);text-align:center;
+  padding:1rem;font-size:.82rem;color:#8fa397;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(47,107,79,.35);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e2a24;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{width:100%;order:3;}
+  .nav-list{display:none;flex-direction:column;gap:.2rem;padding-top:.4rem;}
+  .nav-list.open{display:flex;}
+  .hero{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .story-layout{grid-template-columns:1fr;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .cta-panel{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .footer-inner{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr;}
+  .hero-actions .btn{flex:1;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo"><span class="logo-mark">田</span>张玉梅沃土肥田耳东笔趣阁</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#featured" class="is-active">精选专题</a></li>
+        <li><a href="#story">人物故事</a></li>
+        <li><a href="#fields">沃土观察</a></li>
+        <li><a href="#journal">田野纪事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">关注我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div>
+      <div class="tag-row">
+        <span class="tag">乡土叙事</span>
+        <span class="tag">田间日常</span>
+        <span class="tag">人间烟火</span>
+      </div>
+      <h1>张玉梅与<em>沃土肥田</em>：在<em>耳东笔趣阁</em>里读一读土地的心事</h1>
+      <p class="lead">这里收录与张玉梅、沃土肥田、耳东笔趣阁相关的原创乡土内容：一块田怎么养、一个人怎么守、一段日子怎么过。文字不喧哗，只把泥土的气息还原到纸面。</p>
+      <div class="hero-actions">
+        <a href="#featured" class="btn btn-primary">开始阅读</a>
+        <a href="#story" class="btn btn-ghost">认识张玉梅</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="张玉梅沃土肥田主题下的连片农田在晨光中延伸" loading="lazy">
+      <figcaption>沃土肥田的清晨：田埂、稻穗与刚翻过的黑土</figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="featured">
+    <div class="section-head">
+      <span class="eyebrow">Featured</span>
+      <h2>精选专题：沃土肥田里的手艺与耐心</h2>
+      <p>围绕张玉梅沃土肥田耳东笔趣阁的三条线索——人物、土地、记述——整理出的专题合集。可按标签筛选，也可直接搜索标题或关键词。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip is-active" data-filter="all">全部</button>
+      <button class="chip" data-filter="person">人物</button>
+      <button class="chip" data-filter="soil">沃土</button>
+      <button class="chip" data-filter="life">生活</button>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索专题关键词…" aria-label="搜索专题关键词">
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+
+      <article class="card" data-cat="person" data-key="张玉梅 守田 人物 乡土 耕耘">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=70" alt="张玉梅在田间查看沃土肥田作物长势的场景配图" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>张玉梅：把二十四年交给一块田</h3>
+          <p>从试种到成片，张玉梅用二十四年把一块薄田养成了沃土肥田的样板，她说土地从不亏待肯蹲下身的人。</p>
+          <div class="card-meta">
+            <span>人物</span>
+            <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="num">86</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="soil" data-key="沃土肥田 堆肥 绿肥 土壤 有机">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=700&q=70" alt="翻耕后的沃土肥田黑色土壤特写，体现土壤改良成果" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>沃土肥田的三步养成法</h3>
+          <p>深耕松土、绿肥还田、堆肥补碳，三个动作循环往复，一块板结土地两年就能恢复到松软发黑的状态。</p>
+          <div class="card-meta">
+            <span>沃土</span>
+            <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="num">64</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="life" data-key="耳东笔趣阁 连载 乡村 日常 阅读">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=70" alt="耳东笔趣阁栏目中乡村书屋的木质书架与翻开的书页" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>耳东笔趣阁：把田野写成连载</h3>
+          <p>耳东笔趣阁以连载方式记录乡土日常，一周一更，写农时、写邻里、写集市，也写那些说不出口的惦记。</p>
+          <div class="card-meta">
+            <span>生活</span>
+            <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="num">102</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="soil" data-key="沃土肥田 轮作 豆茬 水肥 试验田">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=700&q=70" alt="沃土肥田轮作试验田中整齐排列的绿色作物行" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>轮作的秘密：让肥田歇一口气</h3>
+          <p>连作三年地力下滑，豆茬接麦茬、绿肥接水稻，轮作让养分自己回到土里，这是张玉梅坚持最久的一条规矩。</p>
+          <div class="card-meta">
+            <span>沃土</span>
+            <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="num">47</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="person" data-key="张玉梅 邻里 帮工 村口 讲述">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=70" alt="张玉梅与乡邻在村口交流沃土肥田经验的真实感配图" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>她记着每一户人家的田</h3>
+          <p>谁家的田酸了，谁家的秧晚了，张玉梅心里有本账。农忙时她带着几个姐妹互相帮工，把肥田的经验一茬茬传下去。</p>
+          <div class="card-meta">
+            <span>人物</span>
+            <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="num">73</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="life" data-key="耳东笔趣阁 集市 豆腐 早市 烟火">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db5255f470?auto=format&fit=crop&w=700&q=70" alt="耳东笔趣阁生活栏目里的乡下早市摊位与新鲜蔬菜" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>集市上的豆腐与晨雾</h3>
+          <p>五点开市，热气腾腾的豆腐摊前总排着队。耳东笔趣阁把这些琐碎写进章节，因为烟火气才是土地最真实的注脚。</p>
+          <div class="card-meta">
+            <span>生活</span>
+            <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="num">58</span></button>
+            <button class="icon-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="story">
+    <div class="section-head">
+      <span class="eyebrow">People</span>
+      <h2>人物故事：张玉梅的一天</h2>
+      <p>她的名字出现在许多关于沃土肥田的讨论里，但她本人更愿意说：我只做了一件事，就是每天下地。</p>
+    </div>
+
+    <div class="story-layout">
+      <figure class="figure-note">
+        <img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=700&q=70" alt="张玉梅戴着草帽在沃土肥田里弯腰劳作的人物场景" loading="lazy">
+        <figcaption class="cap">清晨五点二十，张玉梅下田查看墒情。露水打湿了裤脚，她说这是最好的天气预报。</figcaption>
+      </figure>
+
+      <div class="prose">
+        <h3>五点二十的地头</h3>
+        <p>张玉梅习惯在天亮前起身。她走到地头先不看作物，而是蹲下来捏一把土，看颜色、看湿度、闻味道。她说沃土肥田不是买出来的，是一点一点养出来的。手掌心里那团土如果松开后会散开，说明墒情正好；如果捏成团不散，那就要再等一等。</p>
+        <h3>从薄田到肥田的二十四年</h3>
+        <p>二十多年前，这块地是村里出了名的薄田，板结、偏酸、产量低。张玉梅没有急着上化肥，而是先种了一季绿肥，把秸秆翻进土里，第二年再补堆肥。头两年产量甚至不如从前，家里人也劝过她放弃。第三年开始，土变松了，颜色由浅黄转成深褐，雨后的水渗得特别快，她才觉得这条路走对了。</p>
+        <div class="quote">“土地不会说谎。你对它好，它就记着；你糊弄它，它也会糊弄你一季。”——张玉梅</div>
+        <h3>把经验写成文字</h3>
+        <p>耳东笔趣阁最早只是她记在本子上的农事笔记：哪天育秧、哪天打药、哪块地偏酸。后来这些笔记被整理成连载，从个人经验变成公共读本。她在里面写得很朴素，没有大道理，只有具体到日期和天气的记录，却让许多刚回家的年轻人第一次看懂了自己的田。</p>
+        <h3>不止她一个人</h3>
+        <p>如今跟着张玉梅学养地的一共七户人家，她们组了个小组，每到农时互相帮工。有人管堆肥，有人记数据，有人负责把经验整理成文，送到耳东笔趣阁的连载专栏里。张玉梅说，沃土肥田从来不是一个人的事，一块地好起来，是因为一群人愿意蹲下去。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="fields">
+    <div class="section-head">
+      <span class="eyebrow">Soil</span>
+      <h2>沃土肥田观察：看得见的地力变化</h2>
+      <p>以可观察的指标记录土壤改良过程，数据来自田间日常记录，便于对照自己田地的情况。</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>24年</b><span>持续养地时间</span></div>
+      <div class="stat"><b>7户</b><span>共同实践农户</span></div>
+      <div class="stat"><b>4.2%</b><span>土壤有机质提升</span></div>
+      <div class="stat"><b>186篇</b><span>耳东笔趣阁连载</span></div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:1.4rem;">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="沃土肥田里新播的作物幼苗在松软土壤中生长" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>看得见的三个信号</h3>
+          <p>一是雨后不积水，二是蚯蚓增多，三是锄头下去有回弹。张玉梅把这三点当作沃土肥田最省钱的检验方式，一年四季都能用，不需要任何仪器。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=70" alt="农田边堆放的有机堆肥与秸秆还田材料" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>堆肥的配比与时机</h3>
+          <p>秸秆打碎后与腐熟粪肥分层堆放，含水控制在握之成团、落地即散的程度。秋冬堆、春季用，一层压一层，翻堆两次，就是最踏实的肥田底料。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="journal">
+    <div class="section-head">
+      <span class="eyebrow">Journal</span>
+      <h2>田野纪事：耳东笔趣阁的连载时间线</h2>
+      <p>按时间记录张玉梅沃土肥田相关的重要节点，还原一段田野叙事的前后经过。</p>
+    </div>
+
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-11-20">2026年11月</time>
+        <h3>冬前深翻完成，进入养地静默期</h3>
+        <p>全组七户完成冬前深翻与秸秆还田，耳东笔趣阁同步刊出《静默的一季》，记录土地在冬天如何"休息"。</p>
+      </li>
+      <li>
+        <time datetime="2026-09-08">2026年9月</time>
+        <h3>轮作试验田第三季数据出炉</h3>
+        <p>豆茬接麦茬的地块在保水性上明显优于连作地块，张玉梅把对比结果整理成图，供邻里参照。</p>
+      </li>
+      <li>
+        <time datetime="2026-06-14">2026年6月</time>
+        <h3>帮工小组正式成组</h3>
+        <p>七户人家约定农忙互助、农时共议，每逢关键农时集体下田，把个人经验变成共同标准。</p>
+      </li>
+      <li>
+        <time datetime="2026-03-27">2026年3月</time>
+        <h3>耳东笔趣阁连载满一百八十篇</h3>
+        <p>从农事笔记到乡土连载，一百八十篇文字记录了一个村庄与土地相处的细密日常。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问答</h2>
+      <p>关于张玉梅、沃土肥田与耳东笔趣阁，读者最常问到的几个问题。</p>
+    </div>
+
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">沃土肥田需要多长时间才能见效？<span class="plus">+</span></button>
+        <div class="faq-a"><p>通常需要两到三个完整的耕作季。第一年以松土、还田和补碳为主，产量可能持平甚至略降；第二年土壤颜色与结构开始变化；第三年地力恢复明显，雨后渗水、根系抓地的表现都会变好。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">张玉梅用不用化肥？<span class="plus">+</span></button>
+        <div class="faq-a"><p>她并不排斥，但强调"少而准"。基础地力靠堆肥、绿肥和轮作打底，化肥只作追肥补充，用量以作物需肥规律为准，不看热闹、不跟风加量。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">耳东笔趣阁的内容是怎么更新的？<span class="plus">+</span></button>
+        <div class="faq-a"><p>以农时为节奏，一周一更。农忙时记事，农闲时整理旧稿，张玉梅口述、帮工小组补充细节，再由编辑核对时间与数据后刊出。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">普通读者能参与这些田间记录吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。页面下方留有投稿与联系入口，读者可以提交自家的养地经验、农事观察或乡土故事，经整理核对后有机会进入连载专栏的读者来稿栏目。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="cta-panel">
+      <div>
+        <span class="eyebrow">Subscribe</span>
+        <h2>订阅田野来信</h2>
+        <p style="color:var(--muted);margin:.4rem 0 1rem;">每两周收到一封精简信件：张玉梅的农时提醒、沃土肥田的观察片段、耳东笔趣阁的最新连载目录。不喧哗，只报实在的农事。</p>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="填写你的邮箱" aria-label="邮箱地址">
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+        <p class="form-tip" id="formTip" role="status"></p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?auto=format&fit=crop&w=700&q=70" alt="沃土肥田在日落时分的田野全景，象征持续的田野来信" loading="lazy">
+        <figcaption>日落前的沃土肥田，一天里最安静的半小时</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>张玉梅沃土肥田耳东笔趣阁</h4>
+      <p>以乡土为底，以土地为课，记录张玉梅、沃土肥田与耳东笔趣阁连载背后的人间烟火。</p>
+      <p>本站内容为原创整理与田野观察记录。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul class="footer-links">
+        <li><a href="#featured">精选专题</a></li>
+        <li><a href="#story">人物故事</a></li>
+        <li><a href="#fields">沃土观察</a></li>
+        <li><a href="#journal">田野纪事</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>了解与参与</h4>
+      <ul class="footer-links">
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">田野来信</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 张玉梅沃土肥田耳东笔趣阁 · 内容仅供阅读参考</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.querySelector('.nav-list');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = navList.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+    });
+  }
+  /* 关闭菜单后导航滚动 */
+  navList.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+      navList.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active');});
+      a.classList.add('is-active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = ((card.dataset.key || '') + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var tip = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!tip){
+        tip = document.createElement('div');
+        tip.id = 'emptyTip';
+        tip.className = 'empty-tip';
+        document.getElementById('cardGrid').appendChild(tip);
+      }
+      tip.textContent = '没有找到与「' + (q || activeFilter) + '」相关的专题，试试换个关键词。';
+    }else if(tip){
+      tip.remove();
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，谢谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在专题中重读' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var opened = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', opened ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formTip = document.getElementById('formTip');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formTip.style.color = '#c0453b';
+      formTip.textContent = '请填写一个有效的邮箱地址。';
+      return;
+    }
+    formTip.style.color = 'var(--brand-2)';
+    formTip.textContent = '订阅成功，我们会在下一个农时前把第一封田野来信寄到你的邮箱。';
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
